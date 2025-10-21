@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es-ES">
+ <head>
+  <meta charset="utf-8">
+  <title>Galisteo</title>
+  <link rel="icon" href="img/escudoincon.png" type="image/png" sizes="16x16">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+<!--Fuente de Google-->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+	<link href="https://fonts.googleapis.com/css2?family=Engagement&family=Spectral:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;1,200;1,300;1,400;1,500;1,600;1,700;1,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" type="text/css" href="css/columnas.css">
+  <link rel="stylesheet" type="text/css" href="css/estilo.css">
+
+<!--icono de google fonts-->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=home" />
+
+ </head>
+
+<body>
+
+<!-- Comienza el encabezado -->
+
+<header>
+  <a href="index.html"><h1></h1></a>
+
+
+</header>
+<nav>
+  <ul>
+    <li><a href="index.html"><i class="material-symbols-outlined">
+home</i></a></li>
+    <li><a href="#">Datos personales</a></li>
+    <li><a href="https://www.carmona.org/" target="_blank">Formación</a></li>
+    <li><a href="formacionyempleo.jpeg">Experiencia</a></li>
+    <li><a href="#">Contacta</a></li>
+ </ul>
+</nav>
+<!-- Fin del encabezado -->
+
+<main>
+  <section class="col-12">
+    <article class="col-6">
+      <h2 id="indice00">Índice de <span>contenidos</span></h2>
+      <ul>
+        <li> <a href="#lista01">Listas</a></li>
+        <li> <a href="#imagenes02"> Imágenes</a> </li>
+      </ul>
+
+      <p>Hola, este es <a href="#">un texto</a> en <b>negrita</b>.©</p>
+      <p>Y este es en <i>cursiva</i>.</p>
+      <p><a href="https://www.carmona.org" target="new">Visita la web de ayuntamiento de 
+    	Carmona</a>
+      </p>
+    </article>
+  </section>
+
+  <section class="col-12">
+    <h2 id="lista01">Listas</h2>
+    <p><a href="#indice00">volver al índice << </a> </p>
+
+    <article class="col-3">
+      <div class="caja">
+        <h3>Lista desordenada</h3>
+        <ul>
+            <li>Un elemento</li>
+            <li>otro elemento</li>
+        </ul>
+      </div>
+    </article>
+    <article class="col-3">
+      <div class="caja">
+      <h3>Lista ordenada</h3>
+      <ol>
+          <li>Un elemento</li>
+          <li>otro elemento</li>
+      </ol>
+    </div>
+    </article>
+   
+    <article class="col-3">
+      <div class="caja">
+      <h3>Listas anidadas</h3>
+      <ol>
+        <li>Desordenadas
+            <ul>
+                <li>este</li>
+                <li>otro</li>
+            </ul>
+        </li>
+          <li>Un elemento</li>
+          <li>otro elemento</li>
+      </ol>
+    </div>
+    </article>
+    
+    <article class="col-3">
+      <div class="caja">
+      <h3>Lista de definición</h3>
+      <dt>
+          <dt>Ingredientes</dt>
+              <dd>Patatas</dd>
+              <dd>Huevos</dd>
+              <dd>Aceite</dd>
+      </dt>
+    </div>
+    </article>
+  </section>
+
+
+
+
+<section class="col-12">
+  <h2 id="imagenes02">Imagen</h2>
+  <article class="col-6">
+    <h3>Desde la ruta relativa en local</h3>
+    <img src="img/20160226210830visita-carmona-puerta-sevilla.jpg" 
+    alt="Puerta de Sevilla en Carmona" 
+    title="Puerta de Sevilla en Carmona titulo"
+    width="100%">
+  </article>
+  <article class="col-6">
+    <h3>Desde la ruta absoluta</h3>
+      <!-- <img src="https://www.viviandalucia.com/wp-content/uploads/2020/06/cosa-vedere-a-carmona-1170x780.jpg"
+      width="100%"> -->
+
+    <a href="https://turismo.carmona.org" target="new" title="Abre en una pestaña nueva... ">
+    <img src="https://turismo.carmona.org/wp-content/uploads/2020/05/un-lugar-min-1024x703.jpg" width="100%">
+    </a>
+  </article>
+
+  <div style="clear: both;"><hr></div>
+
+  <article class="col-6">
+    <h3>Imágenes de fondo</h3>
+    <div class="imgfondo">
+      <p>Ejemplo de imagen de fondo</p>
+    </div>
+  </article>
+
+  <article class="col-6">
+    <h3>The picture Element</h3>
+    <picture>
+      <source media="(min-width: 1000px)" srcset="img/ALCAZAR1300.jpg">
+      <source media="(min-width: 500px)" srcset="img/ALCAZAR400.jpg">
+      <img src="img/20160226210830visita-carmona-puerta-sevilla.jpg" style="width:100%;">
+    </picture>
+  </article>
+</section>
+
+<section>
+  <article>
+    <h2>Tablas</h2>
+    <table style="background-color: white; width: 75%;">
+      <tr>
+        <th style="width: 50%">Nombre</th>
+        <th style="width: 20%">Teléfono</th>
+        <th style="width: 30%">Correo-e</th>
+        
+      </tr>
+      <tr>
+        <td>Antonio Galisteo Muñoz</td>
+        <td>666999888</td>
+        <td>carmonaweb25@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Alberto García</td>
+        <td>666999888</td>
+        <td>albertoweb25@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Cristina Martinez</td>
+        <td>666999888</td>
+        <td>xtina5@gmail.com</td>
+      </tr>
+
+    </table>
+
+
+
+
+
+
+  </article>
+
+
+
+  <article>
+<h2>Tabla con <em>rowspan</em> y <em>colspan</em></h2>
+    <table style="background-color: white;">
+      <tr>
+        <th>Nombre</th>
+        <th colspan="2">Contacto</th>
+        
+      </tr>
+      <tr>
+        <td rowspan="2">Antonio Galisteo Muñoz</td>
+        <td>666999888</td>
+        <td>carmonaweb25@gmail.com</td>
+      </tr>
+      <tr>
+        
+        <td>666999888</td>
+        <td>albertoweb25@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Cristina Martinez</td>
+        <td>666999888</td>
+        <td>xtina5@gmail.com</td>
+      </tr>
+
+    </table>
+  </article>
+
+
+
+
+</section>
+
+<section> 
+  <h2>iframes</h2>
+  <article>
+  <h3>Ayuntamiento</h3> 
+    <iframe src="https://www.carmona.org" height="200" width="600" title="Ejemplo de Iframe"></iframe>
+
+  </article>
+</section>
+
+<section class="col-12">
+  <h2>Contacta</h2>
+  <article class="col-6">
+    <div class="caja">
+      <h3>Mapa</h3>
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1583.2520570007641!2d-5.639349761264772!3d37.47242862174235!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd12f4237bd8419d%3A0xc3f1f055b3f6765a!2sAyuntamiento%20de%20Carmona!5e0!3m2!1ses!2ses!4v1750325294380!5m2!1ses!2ses" 
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </article>
+  <article class="col-6">
+    <div class="caja">
+      <h3>Formulario</h3>
+    </div>
+  </article>
+</section>
+
+
+
+
+
+<section>
+<article>
+    <h3>youtube</h3>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/ZnH9WjE7x8c?si=JnX81S4UzSCrf-5M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</article>
+
+<article>
+  <h3>Contenido dinámico</h3>
+<iframe src="https://www.carmona.org" height="200" width="100%" title="Ejemplo de Iframe" name="dinamico"></iframe>
+
+<p><a href="https://www.formacionyempleo.org/" target="dinamico">Formación y empleo</a></p>
+
+<p><a href="https://www.carmona.org" target="dinamico"> Ayuntamientop de Carmona</a></p>
+
+</article>
+
+
+
+</section>
+
+<section>
+  <h2>Pre y Code</h2>
+<article>
+  <h3>Párrafo</h3>
+  <p>
+    Lorem           ipsum dolor sit amet, consectetur adipiscing elit. Cras vel neque eros. Cras risus metus, feugiat quis est eu, euismod pulvinar elit. Mauris rutrum augue elit, in condimentum velit feugiat at. 
+
+    Nulla           sed dolor in libero euismod malesuada. In gravida efficitur mauris sed imperdiet. Ut nec finibus tellus. Vestibulum commodo lectus magna, non semper diam fringilla quis. Morbi ultrices vehicula quam nec hendrerit. 
+
+    Quisque         ut urna vehicula, ultricies tortor vehicula, luctus nisl. Donec volutpat ipsum id erat faucibus tincidunt. Suspendisse elementum fringilla velit, eget viverra mauris lobortis eu. Duis suscipit velit eget urna porttitor tincidunt. Nam suscipit, lacus eu sodales pulvinar, ligula diam porttitor massa, non faucibus risus dolor vel augue. Aenean ac ultrices odio, in suscipit leo. Mauris in consequat ex, sit amet volutpat ipsum. Mauris imperdiet convallis elit a pharetra.
+  </p>
+<p>
+    Lorem           ipsum dolor sit amet, consectetur adipiscing elit. Cras vel neque eros. Cras risus metus, feugiat quis est eu, euismod pulvinar elit. <br>Mauris rutrum augue elit, in condimentum velit feugiat at. 
+<br>
+    Nulla           sed dolor in libero euismod malesuada. In gravida efficitur mauris sed imperdiet. Ut nec finibus tellus. Vestibulum commodo lectus magna, non semper diam fringilla quis. Morbi ultrices vehicula quam nec hendrerit. 
+<br>
+    Quisque         ut urna vehicula, ultricies tortor vehicula, luctus nisl. Donec volutpat ipsum id erat faucibus tincidunt. Suspendisse elementum fringilla velit, eget viverra mauris lobortis eu. Duis suscipit velit eget urna porttitor tincidunt. <br>Nam suscipit, lacus eu sodales pulvinar, ligula diam porttitor massa, non faucibus risus dolor vel augue. Aenean ac ultrices odio, in suscipit leo. Mauris in consequat ex, sit amet volutpat ipsum. Mauris imperdiet convallis elit a pharetra.
+  </p>
+
+
+
+<h3>PREformateado</h3>
+<pre>
+   Lorem           ipsum dolor sit amet, consectetur adipiscing elit. Cras vel neque eros. Cras risus metus, feugiat quis est eu, euismod pulvinar elit. Mauris rutrum augue elit, in condimentum velit feugiat at. 
+
+    Nulla           sed dolor in libero euismod malesuada. In gravida efficitur mauris sed imperdiet. Ut nec finibus tellus. Vestibulum commodo lectus magna, non semper diam fringilla quis. Morbi ultrices vehicula quam nec hendrerit. 
+
+    Quisque         ut urna vehicula, ultricies tortor vehicula, luctus nisl. Donec volutpat ipsum id erat faucibus tincidunt. Suspendisse elementum fringilla velit, eget viverra mauris lobortis eu. 
+
+    Duis suscipit velit eget urna porttitor tincidunt. Nam suscipit, lacus eu sodales pulvinar, ligula diam porttitor massa, non faucibus risus dolor vel augue. 
+
+    Aenean ac ultrices odio, in suscipit leo. Mauris in consequat ex, sit amet volutpat ipsum. Mauris imperdiet convallis elit a pharetra.
+
+
+</pre>
+
+<h3>Pre + Code</h3>
+<pre>
+   Lorem           ipsum dolor sit amet, consectetur adipiscing elit. 
+   Cras vel neque eros. Cras risus metus, feugiat quis est eu, euismod pulvinar elit. 
+   Mauris rutrum augue elit, in condimentum velit feugiat at. 
+ <code>
+function cambiarColor() {
+  document.body.style.backgroundColor = "#0000FF";
+}
+document.addEventListener("click", cambiarColor);
+    </code>
+
+</pre>
+
+
+</article>
+
+
+
+
+</section>
+
+<section>
+  <h2>Multimedia</h2>
+  <article>
+  <h3>Audio</h3>
+  <audio controls>
+  
+    <source src="media/KAROLG-SiAntesTeHubieraConocido.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+</article>
+
+<article>
+  <h3>Videos</h3>
+  <video width="320" height="240" controls>
+  <source src="media/KAROLG-SiAntesTeHubieraConocido.mp4" type="video/mp4">
+  
+Your browser does not support the video tag.
+</video>
+
+
+
+</article>
+
+</section>
+<section>
+  <h2>Modelo de cajas</h2>
+  <article>
+    <div class="caja1">
+      Esto es un texto dentro de una caja1.
+    </div>
+    <div class="caja1">
+      <img src="img/ALCAZAR1_250.gif" width="100%">
+    </div>
+    <div class="caja1" style="background-image: url(img/PuertaSevillaCarmona.jpg); height: 150px;" >
+      Esto es un texto dentro de una caja1.
+    </div>
+
+  </article>
+<article>
+  <div class="caja2">
+    Con un texto de ejemplo
+  </div>
+</article>
+
+<article>
+  <div class="caja3">
+    En esta caja tenemos las esquinas redondeadas.
+  </div>
+</article>
+
+
+</section>
+
+
+
+
+
+
+
+</main>
+
+    <footer>
+      <p>Pié de página</p>
+    </footer>
+ </body>
+
+</html>

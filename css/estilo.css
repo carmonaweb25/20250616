@@ -1,0 +1,361 @@
+
+
+/*Fuente de Google */
+.spectral-extralight {
+  font-family: "Spectral", serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+.spectral-light {
+  font-family: "Spectral", serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.spectral-regular {
+  font-family: "Spectral", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.spectral-medium {
+  font-family: "Spectral", serif;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.spectral-semibold {
+  font-family: "Spectral", serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.spectral-bold {
+  font-family: "Spectral", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.spectral-extrabold {
+  font-family: "Spectral", serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.spectral-extralight-italic {
+  font-family: "Spectral", serif;
+  font-weight: 200;
+  font-style: italic;
+}
+
+.spectral-light-italic {
+  font-family: "Spectral", serif;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.spectral-regular-italic {
+  font-family: "Spectral", serif;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.spectral-medium-italic {
+  font-family: "Spectral", serif;
+  font-weight: 500;
+  font-style: italic;
+}
+
+.spectral-semibold-italic {
+  font-family: "Spectral", serif;
+  font-weight: 600;
+  font-style: italic;
+}
+
+.spectral-bold-italic {
+  font-family: "Spectral", serif;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.spectral-extrabold-italic {
+  font-family: "Spectral", serif;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.engagement-regular {
+  font-family: "Engagement", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+/*estilo de iconos de google fonts*/
+.material-symbols-outlined {
+  font-variation-settings:
+  'FILL' 0,
+  'wght' 100,
+  'GRAD' 0,
+  'opsz' 24;
+  
+  overflow: hidden;
+}
+
+  .material-symbols-outlined{
+    overflow: hidden;
+  }
+
+
+/*para que los bordes de las cajas estén incluidos en el tamaño y para que el tamaño de cajas se ajuste a su contenido*/
+    *{
+      box-sizing: border-box;
+      overflow: auto;
+    }
+
+    body{
+      
+      max-width: 960px;
+      margin: auto;
+      font-size: 16px;
+      background-color: #fff;
+      font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    }
+
+
+    /* Define la semántica */
+    header{
+      background-image: url("../img/farola.jpg");
+      background-size: cover;
+      color: white;
+      height: 150px;
+    }
+.pegajoso{
+        position: sticky;
+        top: 0;
+        display: inline-block;
+
+   }
+    nav{
+      background-color: #1b567b;
+
+    }
+    nav ul{
+      list-style-type: none;
+      margin: 0 0 0 1.5em; /*coincidir el margen derecho con el del main*/
+      padding: 0;
+      overflow: hidden; /**/
+    }
+
+    nav li{
+      float: left;
+      border-left: 1px solid rgba(255, 255, 255, 0.5);
+    }
+
+    nav li a, .dropbtn{
+      display: inline-block;
+      padding: 1em 0.7em;
+      color: white;
+      text-decoration: none;
+      text-transform: uppercase;
+    }
+
+ nav li.dropdown {
+  display: inline-block;
+} 
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f9f9f9;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  text-align: left;
+  text-transform: none;
+}
+
+.dropdown-content a:hover {background-color: #ddd;}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}
+
+    nav li a:hover{
+    background-color: #287eb4;
+    }
+
+    main{
+      margin: 0 1.5em 0 1.5em;
+    }
+    /*en columnas.css @media eliminamos el margin*/
+
+    section{
+      padding: 1em;
+      clear:both;
+    }
+
+
+    h2, h3{
+      font-weight: 600;
+    }
+
+    h1{
+      width: 200px;
+      height: 54px;
+      background-image: url(../logos/logo.png);
+      background-size: cover;
+    }
+
+main a{
+  text-decoration: none;
+  color: #333;
+}
+
+a:hover .caja  {
+  /*background-color: aqua;*/
+  box-shadow: 2px 2px 10px #ccc;
+  
+}
+
+a:hover .caja img{
+  opacity: 0.5;
+}
+
+
+/*
+main a:link{
+  background-color: yellow;
+}
+main a:hover{
+  background-color: yellowgreen;
+}
+*/
+footer h2{
+  font-size: 1.2em;
+}
+
+footer ul{
+  padding: 0;
+}
+
+.grande{
+  text-align: center;
+  padding: 3em 6em;
+}
+ /*en columnas.css @media eliminamos el padding*/
+
+.grande h2{
+  font-size: 2em;
+}
+
+.grande, .fondoclarito{
+    background-color: #eee;
+}
+
+.fondoblanco{
+  background-color: #fff;
+}
+
+/* Define las imágenes */
+  .imgfondo{
+    border: 1px solid blue;
+    height: 600px;
+    background-image: url("../img/LogoAyuntamientoNuevo.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+
+.logosf img{
+  width: 100%;
+}
+
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 1em;
+}
+
+table.adobecolor{
+  width: 100%;
+}
+
+.adobecolor th, .adobecolor td {
+  padding: 0.5em;
+}
+
+table.adobecolor, .adobecolor th, .adobecolor td{
+  border: 5px solid #fff;
+  border-collapse: collapse;
+
+} 
+
+pre{margin: 30px;
+  background-color: lightgoldenrodyellow;
+}
+
+
+.caja{
+  margin: 1em;
+}
+
+
+.caja1{
+  border: 1px solid yellow;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  margin-right: 0.5em;
+  margin-left: 0.5em;
+
+  padding: 0.5em 1em;
+}
+
+.caja2{
+  background-color: rgb(127, 214, 255);
+  border-left: 5px dotted darkblue;
+  padding: 1em;
+  margin: 1em;
+}
+
+.caja2:hover{
+  background-color: lightpink;
+}
+
+.caja3{
+  background-color: rgb(127, 214, 255);
+  border: 1px solid darkblue;
+  padding: 1em;
+  margin: 1em;
+
+  border-top-left-radius: 1em;
+border-top-right-radius: 1em;
+
+}
+
+
+.sprite01{
+  background-image: url(../img/spriteIcon.jpg);
+  width: 16px;
+  height: 16px;
+  display: inline-block;
+}
+#btn1 {
+  background-position: -20px 0px;
+}
+
+#btn2
+ {
+  background-position: -32px 0px;
+}
